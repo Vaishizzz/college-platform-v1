@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Community</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/community.css') }}">
+</head>
+<body>
+
+{% include "partials/sidebar.html" %}
+
+<h2>Community Posts</h2>
+
+<form id="community-form">
+  <textarea name="content" id="content" required placeholder="Share something..."></textarea>
+  <button type="submit">Post</button>
+</form>
+
+<hr>
+
+<div id="posts-container">
+{% for post in posts %}
+  <div class="post">
+    <strong>{{ post.username }}</strong>
+    <p>{{ post.content }}</p>
+    <small>{{ post.created_at }}</small>
+  </div>
+{% endfor %}
+</div>
+
+<script src="{{ url_for('static', filename='js/community.js') }}"></script>
+
+</body>
+</html>

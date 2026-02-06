@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/admin.css') }}">
+</head>
+<body>
+
+{% include "partials/sidebar.html" %}
+
+<h1>Admin Dashboard</h1>
+
+<div class="stats">
+  <div>Total Users: {{ users }}</div>
+  <div>Total Posts: {{ posts }}</div>
+  <div>Marketplace Items: {{ items }}</div>
+</div>
+
+<h3>Recent Logs</h3>
+<ul id="logs"></ul>
+
+<script src="{{ url_for('static', filename='js/admin.js') }}"></script>
+</body>
+</html>

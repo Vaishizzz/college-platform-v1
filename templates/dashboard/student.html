@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Dashboard</title>
+  <link rel="stylesheet" href="/static/css/dashboard.css">
+</head>
+<body>
+
+<div class="layout">
+
+  <!-- SIDEBAR -->
+  <div class="sidebar">
+    <h2>College</h2>
+    <a href="/dashboard">🏠 Dashboard</a>
+    <a href="/community">💬 Community</a>
+    <a href="/marketplace">🛒 Marketplace</a>
+    <a href="/chat">📨 Chat</a>
+    <!--<a href="/courses">📚 Courses</a>
+    <a href="/lost-found">🎒 Lost & Found</a>
+    <a href="/events">📅 Events</a>
+    <a href="/complaints">📝 Complaint Box</a>-->
+    <a href="/logout" class="logout">🚪 Logout</a>
+  </div>
+
+  <!-- MAIN -->
+  <div class="main">
+
+    <div class="topbar">
+      <h1>Welcome, {{ session["user"] }}</h1>
+      
+    </div>
+
+    <!-- CARDS -->
+    <div class="cards">
+      <div class="card">
+        <h3>Community</h3>
+        <p>Share knowledge & ideas</p>
+        <a href="/community">Open</a>
+      </div>
+
+      <div class="card">
+        <h3>Marketplace</h3>
+        <p>Buy / Sell / Rent</p>
+        <a href="/marketplace">Open</a>
+      </div>
+
+      <div class="card">
+        <h3>Chat</h3>
+        <p>Talk to students & faculty</p>
+        <a href="/chat">Open</a>
+      </div>
+
+    <!----  <div class="card">
+        <h3>Courses</h3>
+        <p>Your enrolled courses</p>
+        <a href="/courses">View</a>
+      </div>
+
+      <div class="card">
+        <h3>Lost & Found</h3>
+        <p>Report lost items</p>
+        <a href="/lost-found">Open</a>
+      </div>
+
+      <div class="card">
+        <h3>Events</h3>
+        <p>Workshops & seminars</p>
+        <a href="/events">Open</a>
+      </div>-->
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>

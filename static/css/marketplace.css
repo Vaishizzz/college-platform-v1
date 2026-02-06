@@ -1,0 +1,28 @@
+.market-item {
+  background: white;
+  padding: 16px;
+  border-radius: 10px;
+  margin-bottom: 16px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.market-actions {
+  margin-top: 10px;
+}
+
+.market-actions .request {
+  background: #1a73e8;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+}
+
+.market-actions .accept {
+  background: #34a853;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  margin-left: 6px;
+}

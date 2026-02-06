@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Chat</title>
+  <link rel="stylesheet" href="/static/css/chat.css">
+</head>
+<body>
+
+<div class="layout">
+  {% include "partials/sidebar.html" %}
+
+  <div class="main chat-layout">
+    <!-- USER LIST -->
+    <div class="chat-users">
+      {% for user in users %}
+        <div class="user" data-id="{{ user.id }}">
+          {{ user.username }}
+        </div>
+      {% endfor %}
+    </div>
+
+    <!-- CHAT BOX -->
+    <div class="chat-box">
+      <div class="messages" id="messages"></div>
+
+      <form id="chatForm">
+        <input type="text" id="messageInput" placeholder="Type a message..." required>
+        <button type="submit">Send</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<script>
+  window.SESSION_USER_ID = {{ session["user_id"] }};
+</script>
+<script src="/static/js/chat.js"></script>
+</body>
+</html>
